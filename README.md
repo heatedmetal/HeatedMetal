@@ -1,0 +1,58 @@
+![](https://github.com/DataCluster0/HeatedMetal/blob/main/Resources/Logo.png)
+
+# Discord
+- [Heated Metal](https://discord.gg/heatedmetal)
+
+# Donations
+<a href="https://www.buymeacoffee.com/DataCluster0" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/arial-yellow.png" style="width: 217px !important; height: 60px !important;" >
+
+# About
+> [!NOTE]
+> Heated Metal is an SDK for Tom Clancy's Rainbow Six Siege (Year 5)
+
+>[!IMPORTANT]
+> Supported Seasons:
+> - ***Neon Dawn - Y5S4.2.0_C5914517_D1181197_S40892_15241382 ( HM [Latest](https://github.com/DataCluster0/HeatedMetal/releases) )***
+> - ***Shadow Legacy - Y5S3.3.1_C5789341_D1135607_S40332_15018155 ( HM [0.2.3](https://github.com/DataCluster0/HeatedMetal/releases/0.2.3) )***
+> - These game builds can be downloaded [**Here**](https://github.com/JOJOVAV/r6-downloader/releases)
+
+# Information
+>[!TIP]
+> Default Keybinds:
+> - **F1**: Context Menu (Console, Inventory, Etc..)
+> - **F3**: Map Editor
+> - Use ``Setup`` in the **Console** to make keybind changes.
+
+>[!IMPORTANT]
+> - The **Host** can give **Admin** permissions to other **players** (Console -> Network -> Connections).
+> - **Admin** permissions will allow the player to use the ***Editor*** and other features alongside the ***Host***.
+> - **Quirrel** documentation can be found [here](https://github.com/DataCluster0/HeatedMetal/blob/main/QuirrelDoc.h).
+
+# Installation
+>[!WARNING]
+> Requirements:
+> - The latest [**Visual C++ Redistributables**](https://aka.ms/vs/17/release/vc_redist.x64.exe)
+> - Medium or above in-game textures. ***(Shadow Legacy Only)***
+> - ***Vulkan executable is not supported (use DXVK).***
+> - Disable ***external*** overlay's **(Might cause UI to not render)**
+
+>[!NOTE]
+> - **Files must be installed into the game root folder.**
+> - File Structure:
+> ```
+> HeatedMetal/HeatedMetal.dll
+> DefaultArgs.dll
+> RainbowSix.exe
+> ```
+
+# Features
+Full extended scripting language (***Quarrel***)
+
+<summary><h2>Unrestricted Items</h2></summary>
+<img src="https://github.com/DataCluster0/HeatedMetal/blob/main/Resources/WeaponAttachments.gif" style="width: 600px !important; height: 300px !important;" >
+
+<summary><h2>Map Editor</h2></summary>
+<img src="https://github.com/DataCluster0/HeatedMetal/blob/main/Resources/Editor.gif" style="width: 600px !important; height: 300px !important;" >
+
+<summary><h2>Other Features</h2></summary>
+<img src="https://github.com/DataCluster0/HeatedMetal/blob/main/Resources/WeaponInspect.gif" style="width: 600px !important; height: 300px !important;" >

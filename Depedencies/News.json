@@ -1,0 +1,25 @@
+[
+  {
+    "ID": -1,
+    "ImageID": "0xA115A2742",
+    "Title": "Discord",
+    "Subtitle": "discord.gg/7mR9VxBxWd",
+    "Description": [
+      "Consider joining the Official Discord for support or community made content!"
+    ]
+  },
+  {
+  "ID": 14,
+  "ImageID": "0x1D103DF901",
+  "Title": "Patch Notes ( v0.4.2 )",
+  "Subtitle": "v0.4.2",
+  "Description": [
+    "* Crash Fixes.",
+    "* UI Changes.",
+    "* Stability Improvements.",
+    "And more.",
+    "",
+    "Check latest GitHub release for full details."
+  ]
+}
+]
